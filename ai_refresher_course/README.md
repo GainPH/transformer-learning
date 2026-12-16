@@ -11,7 +11,7 @@
 
 ---
 
-## แผนการเรียน (Learning Roadmap — 8 บท)
+## แผนการเรียน (Learning Roadmap — 10 บท)
 
 ```mermaid
 flowchart LR
@@ -21,7 +21,9 @@ flowchart LR
     C4 --> C5["บทที่ 5<br/>Sequence, RNN/LSTM & NLP"]
     C5 --> C6["บทที่ 6<br/>Self-Attention & Transformer"]
     C6 --> C7["บทที่ 7<br/>Modern Transformers"]
-    C7 --> C8["บทที่ 8 (Capstone)<br/>Transformer for Time-Series"]
+    C7 --> C8["บทที่ 8<br/>Transformer for Time-Series"]
+    C8 --> C9["บทที่ 9<br/>Diagnostics & Training Tricks"]
+    C9 --> C10["บทที่ 10 (Production)<br/>PatchTST, iTransformer & HF"]
 ```
 
 | บทที่ | Notebook | เฉลย (Solutions) | อ้างอิงจากสไลด์เดิม | หัวข้อสำคัญ & จุดเชื่อมสู่ Time-Series |
@@ -34,8 +36,10 @@ flowchart LR
 | **6** | [06_attention_and_transformer_from_scratch.ipynb](notebooks/06_attention_and_transformer_from_scratch.ipynb) | [เฉลยบทที่ 6](solutions/06_attention_and_transformer_from_scratch_solutions.ipynb) | `6.2` | Self-Attention 6 ขั้นตอน (*"Thinking Machines"*), Q/K/V, Scaled Dot-Product, Multi-Head Attention (*"I kicked the ball"*), Positional Encoding, Residual & LayerNorm, Causal Masking |
 | **7** | [07_modern_transformers_encoder_decoder.ipynb](notebooks/07_modern_transformers_encoder_decoder.ipynb) | [เฉลยบทที่ 7](solutions/07_modern_transformers_encoder_decoder_solutions.ipynb) | `6.2` (ต่อยอด) | Encoder-only (BERT) vs Decoder-only (GPT) vs Encoder-Decoder, การสร้างและเทรน Transformer จริงด้วย PyTorch, Pre-LN vs Post-LN, การอ่าน Attention Heatmap |
 | **8** | [08_transformer_for_time_series.ipynb](notebooks/08_transformer_for_time_series.ipynb) | [เฉลยบทที่ 8](solutions/08_transformer_for_time_series_solutions.ipynb) | บทเสริมสู่งานจริง | NLP vs Time-Series, Linear Projection & Patching (PatchTST), Temporal Features, Sliding Window & Data Leakage, สร้าง Time-Series Transformer พยากรณ์ข้อมูลจริงใน PyTorch + สรุปสถาปัตยกรรมยอดนิยม (Informer, Autoformer, PatchTST, iTransformer, TFT) |
+| **9** | [09_timeseries_diagnostics_and_training_tricks.ipynb](notebooks/09_timeseries_diagnostics_and_training_tricks.ipynb) | [เฉลยบทที่ 9](solutions/09_timeseries_diagnostics_and_training_tricks_solutions.ipynb) | บทเสริมงานจริง | Seasonal Decomposition, Stationarity (ADF Test), ACF/PACF, Causal Cleaning, Business Metrics (MAPE/WAPE/MASE), Rolling Backtesting, AdamW + Warmup/Cosine LR & การ Debug กราฟ Loss |
+| **10** | [10_production_ts_transformers_and_benchmarks.ipynb](notebooks/10_production_ts_transformers_and_benchmarks.ipynb) | [เฉลยบทที่ 10](solutions/10_production_ts_transformers_and_benchmarks_solutions.ipynb) | บทเสริม Production | Channel-Independent PatchTST vs iTransformer (`C x C` Variable Attention), Known Future Covariates, Benchmark 4 โมเดล (`Naive` vs `LightGBM` vs `iTransformer` vs **HuggingFace `PatchTSTForPrediction`**) และ Anomaly Detection |
 
-> **ถ้าเวลาน้อยและอยากเข้าเรื่อง Transformer เร็วที่สุด:** แนะนำให้อ่าน **บทที่ 3** (ทวน Backprop/PyTorch) $\rightarrow$ **บทที่ 5** (ทวน RNN/LSTM) $\rightarrow$ **บทที่ 6** $\rightarrow$ **บทที่ 7** $\rightarrow$ **บทที่ 8** ก่อน แล้วค่อยย้อนมาเก็บ บทที่ 1, 2, 4 เพิ่มความแน่นครับ
+> **ถ้าเวลาน้อยและอยากเข้าเรื่อง Transformer เร็วที่สุด:** แนะนำให้อ่าน **บทที่ 3** (ทวน Backprop/PyTorch) $\rightarrow$ **บทที่ 5** (ทวน RNN/LSTM) $\rightarrow$ **บทที่ 6** $\rightarrow$ **บทที่ 7** $\rightarrow$ **บทที่ 8** $\rightarrow$ **บทที่ 9–10** ก่อน แล้วค่อยย้อนมาเก็บ บทที่ 1, 2, 4 เพิ่มความแน่นครับ
 
 ---
 
