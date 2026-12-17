@@ -52,7 +52,7 @@ flowchart LR
 
 ### วิธีที่ 2: รันในเครื่อง (VS Code / JupyterLab)
 ```bash
-# 1. สร้าง virtual environment (แนะนำ Python 3.10+)
+# 1. สร้าง virtual environment (แนะนำ Python 3.12 — รองรับ PyTorch, HuggingFace Transformers และ ML wheels บน Windows เสถียรที่สุด)
 python -m venv .venv
 
 # 2. เปิดใช้งาน environment (Windows PowerShell)
